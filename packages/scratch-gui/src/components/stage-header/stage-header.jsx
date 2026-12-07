@@ -216,6 +216,7 @@ const StageHeaderComponent = function (props) {
                     target="_blank"
                     data-focusable
                 >
+                    {/* Logo in the embedded player's header. You can come up with a fun logo for the editor! */}
                     <img
                         alt="Scratch"
                         src={placeholderSquare}

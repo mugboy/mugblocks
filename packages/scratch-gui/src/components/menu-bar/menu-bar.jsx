@@ -334,6 +334,7 @@ class MenuBar extends React.Component {
                             className={classNames(styles.menuBarItem)}
                             onClick={this.props.onClickLogo}
                         >
+                            {/* You can come up with a fun logo for the editor! */}
                             <img
                                 id="logo_img"
                                 alt="Scratch"
@@ -618,10 +619,12 @@ class MenuBar extends React.Component {
                                                 styles.accountNavMenu
                                             )}
                                         >
+                                            {/* This is a slot for profile pictures, put something cool in here */}
                                             <img
                                                 className={styles.profileIcon}
                                                 src={placeholderSquare}
                                             />
+                                            {/* Placeholder username shown in the account menu */}
                                             <span>
                                                 {'scratch-user'}
                                             </span>

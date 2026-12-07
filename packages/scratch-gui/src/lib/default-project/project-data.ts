@@ -52,6 +52,8 @@ const projectData = (translateFunction?: TranslatorFunction): object => {
                 ],
                 volume: 100
             }
+            // New projects start with no sprites. You can add a default sprite for new projects here!
+            // Bundle its costume and sound assets in index.ts too.
         ],
         meta: {
             semver: '3.0.0',
