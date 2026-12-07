@@ -12,7 +12,6 @@ import ReactTooltip from 'react-tooltip';
 
 import styles from './coming-soon.css';
 
-import placeholderIcon from './placeholder-square.svg';
 
 const messages = defineMessages({
     message1: {
@@ -57,14 +56,8 @@ class ComingSoonContent extends React.Component {
         return (
             <FormattedMessage
                 {...messages[`message${messageNumber}`]}
-                values={{
-                    emoji: (
-                        <img
-                            className={styles.comingSoonImage}
-                            src={placeholderIcon}
-                        />
-                    )
-                }}
+                // Translated strings contain the {emoji} placeholder, so it needs a value.
+                values={{emoji: ''}}
             />
         );
     }
