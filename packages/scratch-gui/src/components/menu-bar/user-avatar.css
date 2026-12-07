@@ -18,8 +18,9 @@
 
 .avatar-badge-wrapper {
     display: inline-flex;
-    background: url('./cat-ears.svg') no-repeat top ;
-    background-size: contain;
+    background: url('../../lib/assets/placeholder-square.svg') no-repeat top;
+    /* Fills the strip above the avatar: (1.28 - 1) * $menu-bar-button-size tall. */
+    background-size: auto calc($menu-bar-button-size * 0.28);
     align-items: flex-end;
 
     width: $menu-bar-button-size;

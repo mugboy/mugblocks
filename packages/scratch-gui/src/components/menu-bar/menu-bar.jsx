@@ -61,17 +61,11 @@ import styles from './menu-bar.css';
 import helpIcon from '../../lib/assets/icon--tutorials.svg';
 import mystuffIcon from './icon--mystuff.png';
 import dashboardIcon from './icon--dashboard.svg';
-import profileIcon from './icon--profile.png';
 import remixIcon from './icon--remix.svg';
 import dropdownCaret from './dropdown-caret.svg';
 import debugIcon from '../debug-modal/icons/icon--debug.svg';
 
-import scratchLogo from './scratch-logo.svg';
-import scratchLogoAndroid from './scratch-logo-android.svg';
-import ninetiesLogo from './nineties_logo.svg';
-import catLogo from './cat_logo.svg';
-import prehistoricLogo from './prehistoric-logo.svg';
-import oldtimeyLogo from './oldtimey-logo.svg';
+import placeholderSquare from '../../lib/assets/placeholder-square.svg';
 
 import sharedMessages from '../../lib/shared-messages';
 
@@ -105,8 +99,6 @@ const ariaMessages = defineMessages({
         description: 'accessibility text for the my dashboard button'
     }
 });
-
-const getScratchLogo = platform => (platform === PLATFORM.ANDROID ? scratchLogoAndroid : scratchLogo);
 
 const MenuBarItemTooltip = ({
     children,
@@ -232,19 +224,6 @@ class MenuBar extends React.Component {
                 document.documentElement.style.height = '';
             }
 
-            // Change logo for modes
-            if (mode === '1990') {
-                document.getElementById('logo_img').src = ninetiesLogo;
-            } else if (mode === '2020') {
-                document.getElementById('logo_img').src = catLogo;
-            } else if (mode === '1920') {
-                document.getElementById('logo_img').src = oldtimeyLogo;
-            } else if (mode === '220022BC') {
-                document.getElementById('logo_img').src = prehistoricLogo;
-            } else {
-                document.getElementById('logo_img').src = getScratchLogo(this.props.platform);
-            }
-
             this.props.onSetTimeTravelMode(mode);
         };
     }
@@ -362,7 +341,7 @@ class MenuBar extends React.Component {
                                     [styles.clickable]: typeof this.props.onClickLogo !== 'undefined'
                                 })}
                                 draggable={false}
-                                src={getScratchLogo(this.props.platform)}
+                                src={placeholderSquare}
                             />
                         </button>
                         {(this.props.canChangeColorMode || this.props.canChangeLanguage || this.props.canChangeTheme) &&
@@ -641,10 +620,10 @@ class MenuBar extends React.Component {
                                         >
                                             <img
                                                 className={styles.profileIcon}
-                                                src={profileIcon}
+                                                src={placeholderSquare}
                                             />
                                             <span>
-                                                {'scratch-cat'}
+                                                {'scratch-user'}
                                             </span>
                                             <img
                                                 className={styles.dropdownCaretIcon}
@@ -751,7 +730,7 @@ MenuBar.propTypes = {
 };
 
 MenuBar.defaultProps = {
-    logo: scratchLogo,
+    logo: placeholderSquare,
     onShare: () => {}
 };
 
