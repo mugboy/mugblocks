@@ -52,6 +52,16 @@ const baseConfig = new ScratchWebpackConfigBuilder(
                 stream: require.resolve('stream-browserify')
             },
             symlinks: false
+        },
+        snapshot: {
+            // Webpack assumes files under `node_modules` never change, so it doesn't re-read them. With
+            // `symlinks: false`, sibling workspace packages have `node_modules/@scratch/` paths. Exclude
+            // them from that assumption so that the dev server rebuilds when their files change.
+            managedPaths: [/^(.+?[\\/]node_modules[\\/])(?!@scratch[\\/])/]
+        },
+        watchOptions: {
+            // Workspace packages are symlinks in `node_modules`, so changes happen at the link's target.
+            followSymlinks: true
         }
     })
     .addModuleRule({
