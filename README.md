@@ -1,10 +1,16 @@
-# scratch-editor: The Scratch Editor Monorepo
+# scratch-editor-hack-club: A Scratch Editor monorepo for you to hack!
 
 If you'd like to use Scratch, please visit the [Scratch website](https://scratch.mit.edu/). You can build your own
 Scratch project by pressing "Create" on that website or by visiting <https://scratch.mit.edu/projects/editor/>.
 
 This is a source code repository for the packages that make up the Scratch editor and a few additional support
-packages. Use this if you'd like to learn about how the Scratch editor works or to contribute to its development.
+packages. It's intended specifically for Hack Club hackathon participants to make their own forks.
+
+## Getting Started
+
+Check out our step-by-step guides:
+- 🛠️😸 [Hacking the Scratch Editor](packages/scratch-vm/docs/hackingscratch.md) 🛠️😸
+- 🌀🧱 [Making your own Scratch Extension (add weird new blocks!)](packages/scratch-vm/docs/making-extensions.md) 🌀🧱
 
 ## What's in this repository?
 
