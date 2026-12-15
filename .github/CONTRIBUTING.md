@@ -32,9 +32,9 @@ If you want to work on fixing issues, you should be familiar with Git and Github
 ### How to Fix Bugs
 1. Identify which Github issue you are working on. Leave a comment on the issue to let us (and other contributors) know you're working on it.
 2. Make sure you have a fork of this repo (see [Github's forking a repo](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) for details)
-3. Switch to the `develop` branch, and pull down the latest changes from upstream
+3. Switch to the `main` branch, and pull down the latest changes from upstream
 4. Run the code, and reproduce the problem
-5. Create your branch from the `develop` branch
+5. Create your branch from the `main` branch
 6. Make code changes to fix the problem
 7. Run `npm test` to make sure that your changes pass our tests
 8. Commit your changes

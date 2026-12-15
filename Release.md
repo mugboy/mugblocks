@@ -21,7 +21,7 @@ If there are no relevant commits since the last release on that branch, the work
 
 | Branch                 | Acts as                | npm dist-tag      | Example version          |
 |------------------------|------------------------|-------------------|--------------------------|
-| `develop`              | primary release        | `latest`          | `13.8.0`                 |
+| `main`                 | primary release        | `latest`          | `13.8.0`                 |
 | `13.x`, `13.7.x`, etc. | maintenance            | matching the line | `13.7.5`                 |
 | `release/<topic>`      | long-lived prerelease  | `<topic>`         | `13.8.0-accessibility.3` |
 | `hotfix/<topic>`       | short-lived prerelease | `<topic>`         | `13.7.5-paint-fix.1`     |

@@ -15,7 +15,7 @@ const stripPrefix = (prefix) => `\${name.replace(/^${prefix}\\//, "")}`;
 
 export default {
     branches: [
-        'develop',
+        'main',
         '+([0-9])?(.{+([0-9]),x}).x',
         { name: 'release/*', channel: stripPrefix('release'), prerelease: stripPrefix('release') },
         { name: 'hotfix/*', channel: stripPrefix('hotfix'), prerelease: stripPrefix('hotfix') }
