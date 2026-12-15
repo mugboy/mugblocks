@@ -33,7 +33,9 @@ npm ci       # install everything (takes a few minutes the first time)
 npm run build   # build all the packages once
 ```
 
-And then after navigating to packages/scratch-gui:
+```
+cd packages/scratch-gui # navigate to the GUI package
+```
 
 ```
 npm start    # start the editor
@@ -41,7 +43,9 @@ npm start    # start the editor
 
 When the terminal says compiled successfully, then open [**http://localhost:8601/**](http://localhost:8601/) in your browser.
 
-Leave npm start running while you work. Note: When you save a file that is located in scratch-gui, scratch-vm, scratch-paint, or scratch-render, the page will automatically reload to show your change.
+If you can get an error about the port (8601) being in use, you can change it using a command like ```PORT=8602 npm start```.
+
+Leave npm start running while you work. Note: When you save a file that is located in scratch-gui, scratch-vm, scratch-paint, or scratch-render, the page will automatically reload to show your change. 
 
 ## 3. What each package does
 
