@@ -18,7 +18,7 @@ Check out our step-by-step guides:
 This repository is a fork of [scratch-editor](https://github.com/scratchfoundation/scratch-editor), with these
 changes:
 
-- **Branding**: the Scratch logo and Scratch Cat are removed. The menu bar shows a "your logo here" placeholder, and
+- **Branding**: the Scratch logo and Scratch Cat are removed in compliance with our [Trademark Guidelines](https://mitscratch.freshdesk.com/en/support/solutions/articles/4000232107-scratch-trademark-guidelines). The menu bar shows a "your logo here" placeholder, and
   the favicon is a placeholder too.
 - **Default sprite**: new projects start with the Hack Club flag instead of the cat. The flag is also in the sprite
   and costume libraries, and the Cat and Cat Flying sprites are not.
