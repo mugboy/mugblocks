@@ -42,3 +42,18 @@ test('use localized spoken language name in place of localized written language 
     t.equal(localizedNameForChineseInSpanish, 'Chino (mandarín)'); // i.e. should not be 'Chino (simplificado)'
     t.end();
 });
+
+test('speaking without a server set makes no request and resolves', t => {
+    const originalFetch = global.fetch;
+    let requested = false;
+    global.fetch = () => {
+        requested = true;
+        return Promise.reject(new Error('unexpected request'));
+    };
+    t.teardown(() => {
+        global.fetch = originalFetch;
+    });
+    return ext.speakAndWait({WORDS: 'hello'}, {}).then(() => {
+        t.equal(requested, false);
+    });
+});

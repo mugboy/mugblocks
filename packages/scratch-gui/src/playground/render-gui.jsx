@@ -74,8 +74,7 @@ export default appTarget => {
             /> :
             <WrappedGui
                 canEditTitle
-                backpackVisible
-                showComingSoon
+                backpackVisible={Boolean(backpackHost)}
                 backpackHost={backpackHost}
                 canSave={false}
             />

@@ -432,7 +432,6 @@ export default {
         },
         {
             deckIds: [
-                'say-it-out-loud',
                 'record-a-sound'
             ]
         }
@@ -552,7 +551,9 @@ export default {
             ]
         }
         ],
-        urlId: 'animations-that-talk'
+        urlId: 'animations-that-talk',
+        // Hidden because it uses the Text to Speech extension, which is hidden too.
+        hidden: true
     },
 
     'imagine': {
@@ -1815,7 +1816,9 @@ export default {
             ]
         }
         ],
-        urlId: 'talking'
+        urlId: 'talking',
+        // Hidden because it uses the Text to Speech extension, which is hidden too.
+        hidden: true
     },
 
     'add-sprite': {

@@ -139,6 +139,9 @@ export default [
             />
         ),
         extensionId: 'text2speech',
+        // Hidden because it needs a server. To use it, set the server URL in scratch-vm's
+        // scratch3_text2speech extension and remove this flag.
+        hidden: true,
         collaborator: 'Amazon Web Services',
         iconURL: text2speechIconURL,
         insetIconURL: text2speechInsetIconURL,
@@ -161,6 +164,9 @@ export default [
             />
         ),
         extensionId: 'translate',
+        // Hidden because it needs a server. To use it, set the server URL in scratch-vm's
+        // scratch3_translate extension and remove this flag.
+        hidden: true,
         collaborator: 'Google',
         iconURL: translateIconURL,
         insetIconURL: translateInsetIconURL,

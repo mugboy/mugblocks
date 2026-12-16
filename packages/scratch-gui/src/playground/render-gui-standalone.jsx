@@ -67,8 +67,7 @@ export default appTarget => {
     } else {
         gui.render({
             canEditTitle: true,
-            backpackVisible: true,
-            showComingSoon: true,
+            backpackVisible: Boolean(backpackHost),
             backpackHost,
             canSave: false
         });

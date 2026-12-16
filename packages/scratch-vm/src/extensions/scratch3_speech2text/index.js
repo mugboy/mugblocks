@@ -23,10 +23,11 @@ const menuIconURI = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53M
 
 
 /**
- * The url of the speech server.
+ * The url of the speech server, a web socket address starting with `wss://`. Put the address of your own API here!
+ * While this is empty, the extension makes no connection.
  * @type {string}
  */
-const serverURL = 'wss://speech.scratch.mit.edu';
+const serverURL = '';
 
 /**
  * The amount of time to wait between when we stop sending speech data to the server and when
@@ -507,6 +508,10 @@ class Scratch3Speech2TextBlocks {
      * @param {Function} reject - function to call if opening the web socket fails.
      */
     _newSocketCallback (resolve, reject) {
+        if (!serverURL) {
+            reject(new Error('Speech to Text extension: no connection made because serverURL is not set'));
+            return;
+        }
         this._socket = new WebSocket(serverURL);
         this._socket.addEventListener('open', resolve);
         this._socket.addEventListener('error', reject);
