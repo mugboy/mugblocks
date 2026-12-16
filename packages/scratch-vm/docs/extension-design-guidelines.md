@@ -8,6 +8,7 @@ like video, animation, sound, and other coding tools).
 
 This document covers:
 
+- [Prototype or production?](#prototype-or-production)
 - [Scratch Design Philosophy](#scratch-design-philosophy)
 - [Block Design](#block-design)
 - [Block Behavior](#block-behavior)
@@ -15,6 +16,12 @@ This document covers:
 
 For how to write the code, see [Making Your Own Scratch Extension](making-extensions.md) and the
 [extension specification](extensions.md).
+
+## Prototype or production?
+
+Some of these guidelines are strict because they assume the extension will be released as an official part of
+Scratch, where it has to work in many languages, on many devices, for millions of children. If
+you are prototyping, they are not all required. Sections marked **Production only** can be skipped when prototyping. They cover localization, rate limiting, stability, compatibility, firmware checks, and web API communication.
 
 ## Scratch Design Philosophy
 
@@ -204,6 +211,9 @@ sensor value crosses a threshold. For example, the LEGO EV3 extension has both a
   - Such as `button pressed?`, `tilted left?`.
 
 #### Localization
+
+> **Production only.** You can skip this section when prototyping (see
+> [Prototype or production?](#prototype-or-production)).
 
 - All text strings used by the extension should be localized, meaning they are wrapped in a call to a function that
   retrieves the localized version.
@@ -504,8 +514,13 @@ When something does go wrong, the project should keep running.
 
 ### Rate limiting
 
-A Scratch project can run a block far more often than you might expect. A block inside a forever loop that does not request a redraw or yield, such as "change variable", can run thousands of times per second. Other blocks that have visible effects, such as move and turn, run 30
-times per second, and many sprites or clones can be running the same loop at once.
+> **Production only.** You can skip this section when prototyping (see
+> [Prototype or production?](#prototype-or-production)).
+
+A Scratch project can run a block far more often than you might expect. A block inside a forever loop that does not
+request a redraw or yield, such as "change variable", can run thousands of times per second. Other blocks that have
+visible effects, such as move and turn, run 30 times per second, and many sprites or clones can be running the same
+loop at once.
 
 #### Concurrency
 
@@ -544,6 +559,9 @@ Some settings belong to each sprite, and others are shared by the whole project.
 Blocks that only make sense for a sprite, like the pen blocks, can be hidden when the stage is selected.
 
 ### Stability
+
+> **Production only.** You can skip this section when prototyping (see
+> [Prototype or production?](#prototype-or-production)).
 
 Scratch projects are expected to keep working forever. Once an extension is released and people have saved projects
 using it, the extension has to keep loading and running those projects in the same way.
@@ -590,6 +608,9 @@ This is anything the extension brings in and shows, speaks, or reports to the us
 
 ### Compatibility
 
+> **Production only.** You can skip this section when prototyping (see
+> [Prototype or production?](#prototype-or-production)).
+
 #### Officially supported operating systems and browsers
 
 An extension should work everywhere Scratch does. Scratch supports current versions of Chrome, Edge, Firefox and
@@ -623,6 +644,9 @@ to stop everything.
 
 #### Rate limit all input and output
 
+> **Production only.** You can skip this section when prototyping (see
+> [Prototype or production?](#prototype-or-production)).
+
 Bluetooth devices can only handle a limited number of messages per second, and sending more can cause delays or a
 lost connection. Use the `RateLimiter` in `src/util/rateLimiter.js` for everything sent to the device. Messages over
 the limit are dropped, not queued. The LEGO WeDo extension sends at most 20 messages per second, and the LEGO EV3
@@ -632,6 +656,9 @@ Also notice when data from the device stops arriving. The micro:bit extension tr
 has heard nothing for a few seconds.
 
 #### Check firmware version
+
+> **Production only.** You can skip this section when prototyping (see
+> [Prototype or production?](#prototype-or-production)).
 
 Devices in the world are running many versions of their firmware. Check the version on connection where the device
 allows it, and adapt if possible: the LEGO BOOST extension uses a different port mapping for older firmware. If the
@@ -652,6 +679,9 @@ Motor blocks should behave consistently across extensions.
 - All motors stop when the stop button is clicked.
 
 ### Web API communication behavior
+
+> **Production only.** You can skip this section when prototyping (see
+> [Prototype or production?](#prototype-or-production)).
 
 #### Proxy all API communication
 

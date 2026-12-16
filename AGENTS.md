@@ -127,6 +127,42 @@ the core-browser mins of that query.
   implementation methods.
 - i18n strings in extensions are extracted with `format-message`. Run `npm run i18n:src` after changing them.
 
+## Designing Scratch extensions
+
+Before adding an extension, or adding or changing the blocks, menus, or behavior of an existing one, read
+[Extension Design Guidelines](packages/scratch-vm/docs/extension-design-guidelines.md). Design the set of blocks
+first, then write the code.
+
+The guidelines have two tiers:
+
+- **Unlabeled sections apply to every extension**, including prototypes.
+- **Sections marked "Production only"** apply to work intended for release as an official part of Scratch. They
+  cover localization, rate limiting, stability, compatibility, firmware checks, and web API communication.
+
+**Treat extension work as a prototype by default.** Apply the "Production only" sections only when the user says
+the extension is for official Scratch release, or asks for production quality. For a prototype extension this
+overrides the other conventions in this file that assume production: block text and library entries may be plain
+English strings instead of `formatMessage` / `FormattedMessage`, and blocks, opcodes, and menus may be renamed or
+removed freely. When you skip the "Production only" sections, say so in one line in your summary.
+
+The guidelines that matter most, for every extension:
+
+- Prioritize the low floor: easy to start beats powerful.
+- Keep the set small: about a dozen blocks at most, covering the features that combine best with the rest of
+  Scratch rather than everything the device or service can do.
+- Make the first block in the list simple and fun, and make it do something visible as soon as it is clicked.
+- Choose default input values so every block does something interesting when clicked, with no setup block required.
+- Use short, common words. Commands start with a verb, hats start with "when", reporters are nouns, and boolean
+  reporters end with a question mark. Match the wording of similar core and extension blocks.
+- Use at most two inputs per block.
+- Keep menus non-droppable (`acceptReporters` off) unless there is a specific reason.
+- Accept any input without errors: cast with `Cast`, clamp or wrap with `MathUtil`, and never throw from a block. A
+  command that can't run does nothing; a reporter with nothing to report returns 0 or an empty string.
+- Reporters return one number or a short string, are fast, and have no side effects.
+- Stop everything the extension started when the stop button is clicked (`PROJECT_STOP_ALL`).
+- Follow the content safety section: send out as little as possible and nothing that identifies the user, and only
+  bring in content that is appropriate for children.
+
 ## npm workflow
 
 Use `npm ci` from the repo root to install all workspace dependencies from `package-lock.json`.
