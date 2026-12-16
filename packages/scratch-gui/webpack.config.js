@@ -182,6 +182,13 @@ const buildConfig = baseConfig.clone()
             sitemaintenance: './src/playground/site-maintenance.jsx',
             player: './src/playground/player.jsx'
         },
+        optimization: {
+            // Every page uses nearly all of the same code, so put it in one `shared.js` instead of a copy per page.
+            splitChunks: {
+                chunks: 'initial',
+                name: 'shared'
+            }
+        },
         output: {
             path: path.resolve(__dirname, 'build'),
 
