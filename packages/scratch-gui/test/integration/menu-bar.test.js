@@ -54,13 +54,6 @@ describe('Menu bar settings', () => {
         await findByXpath('//div[button[div[span[text()="Share"]]] and @data-tip="tooltip"]');
     });
 
-    test('Logo should be clickable', async () => {
-        await loadUri(uri);
-        await clickXpath('//img[@alt="Scratch"]');
-        const currentUrl = await driver.getCurrentUrl();
-        await expect(currentUrl).toEqual('https://scratch.mit.edu/');
-    });
-
     test('(GH#4064) Project name should be editable', async () => {
         await loadUri(uri);
         const el = await findByXpath('//input[@value="Scratch Project"]');

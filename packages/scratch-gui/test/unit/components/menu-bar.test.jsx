@@ -62,6 +62,18 @@ describe('MenuBar Component', () => {
         expect(button).toBeTruthy();
     });
 
+    test('logo button is disabled without a click handler', () => {
+        const {container} = renderWithIntl(getComponent());
+        expect(container.querySelector('button[aria-label="Home"]').disabled).toBe(true);
+    });
+
+    test('logo button calls its click handler', () => {
+        const onClickLogo = jest.fn();
+        const {container} = renderWithIntl(getComponent({onClickLogo}));
+        fireEvent.click(container.querySelector('button[aria-label="Home"]'));
+        expect(onClickLogo).toHaveBeenCalledTimes(1);
+    });
+
     describe('Save to your computer button', () => {
         const findSaveToComputerButton = container =>
             Array.from(container.querySelectorAll('button'))

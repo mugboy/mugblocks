@@ -51,9 +51,47 @@ const projectData = (translateFunction?: TranslatorFunction): object => {
                     }
                 ],
                 volume: 100
+            },
+            // The default sprite for new projects. Its costume and sound assets are bundled in index.ts.
+            {
+                isStage: false,
+                name: translator(messages.sprite, {index: 1}),
+                variables: {},
+                lists: {},
+                broadcasts: {},
+                blocks: {},
+                currentCostume: 0,
+                costumes: [
+                    {
+                        assetId: '9414447ca2ee91bc617555a00ffbf54f',
+                        name: translator(messages.costume, {index: 1}),
+                        bitmapResolution: 1,
+                        md5ext: '9414447ca2ee91bc617555a00ffbf54f.svg',
+                        dataFormat: 'svg',
+                        rotationCenterX: 92,
+                        rotationCenterY: 32
+                    }
+                ],
+                sounds: [
+                    {
+                        assetId: '83a9787d4cb6f3b7632b4ddfebf74367',
+                        name: translator(messages.pop),
+                        dataFormat: 'wav',
+                        format: '',
+                        rate: 11025,
+                        sampleCount: 258,
+                        md5ext: '83a9787d4cb6f3b7632b4ddfebf74367.wav'
+                    }
+                ],
+                volume: 100,
+                visible: true,
+                x: 0,
+                y: 0,
+                size: 100,
+                direction: 90,
+                draggable: false,
+                rotationStyle: 'all around'
             }
-            // New projects start with no sprites. You can add a default sprite for new projects here!
-            // Bundle its costume and sound assets in index.ts too.
         ],
         meta: {
             semver: '3.0.0',

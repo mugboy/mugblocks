@@ -6125,6 +6125,20 @@
         ]
     },
     {
+        "name": "Hack Club Flag",
+        "assetId": "9414447ca2ee91bc617555a00ffbf54f",
+        "md5ext": "9414447ca2ee91bc617555a00ffbf54f.svg",
+        "dataFormat": "svg",
+        "bitmapResolution": 1,
+        "rotationCenterX": 92,
+        "rotationCenterY": 32,
+        "tags": [
+            "thing",
+            "flag",
+            "hack club"
+        ]
+    },
+    {
         "name": "Hannah-a",
         "assetId": "b983d99560313e38b4b3cd36cbd5f0d1",
         "md5ext": "b983d99560313e38b4b3cd36cbd5f0d1.png",

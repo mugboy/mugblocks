@@ -4,6 +4,7 @@ import {TranslatorFunction} from '../../gui-config';
 
 import popWav from '!arraybuffer-loader!./83a9787d4cb6f3b7632b4ddfebf74367.wav?';
 import backdrop from '!raw-loader!./cd21514d0531fdffb22204e0ec5ed84a.svg?';
+import flag from '!raw-loader!./9414447ca2ee91bc617555a00ffbf54f.svg?';
 
 
 declare function require (path: 'fastestsmallesttextencoderdecoder'): {TextEncoder: typeof TextEncoder};
@@ -36,6 +37,11 @@ const defaultProject = (translator?: TranslatorFunction) => {
         assetType: 'ImageVector',
         dataFormat: 'SVG',
         data: encoder.encode(backdrop)
+    }, {
+        id: '9414447ca2ee91bc617555a00ffbf54f',
+        assetType: 'ImageVector',
+        dataFormat: 'SVG',
+        data: encoder.encode(flag)
     }];
 };
 

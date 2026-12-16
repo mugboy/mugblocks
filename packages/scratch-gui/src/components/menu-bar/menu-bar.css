@@ -42,12 +42,20 @@
 .inactive {
     opacity: 0;
 }
-.scratch-logo {
-    height:  1.6rem;
-    vertical-align: middle;
+.logo-placeholder {
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    height: 1.6rem;
+    padding: 0 0.5rem;
+    border: 1.5px dashed $ui-white;
+    border-radius: 0.35rem;
+    color: $ui-white;
+    font-size: 0.75rem;
+    white-space: nowrap;
 }
 
-.scratch-logo.clickable {
+.logo-placeholder.clickable {
     cursor: pointer;
 }
 

@@ -332,18 +332,22 @@ class MenuBar extends React.Component {
                         <button
                             aria-label={this.props.intl.formatMessage(ariaMessages.home)}
                             className={classNames(styles.menuBarItem)}
+                            disabled={!this.props.onClickLogo}
                             onClick={this.props.onClickLogo}
                         >
                             {/* You can come up with a fun logo for the editor! */}
-                            <img
+                            <span
                                 id="logo_img"
-                                alt="Scratch"
-                                className={classNames(styles.scratchLogo, {
+                                className={classNames(styles.logoPlaceholder, {
                                     [styles.clickable]: typeof this.props.onClickLogo !== 'undefined'
                                 })}
-                                draggable={false}
-                                src={placeholderSquare}
-                            />
+                            >
+                                <FormattedMessage
+                                    defaultMessage="your logo here"
+                                    description="Placeholder text in the menu bar where a custom logo can be added"
+                                    id="gui.menuBar.logoPlaceholder"
+                                />
+                            </span>
                         </button>
                         {(this.props.canChangeColorMode || this.props.canChangeLanguage || this.props.canChangeTheme) &&
                         (<SettingsMenu

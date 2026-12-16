@@ -13,6 +13,7 @@ import TagButton from '../../containers/tag-button.jsx';
 import {legacyConfig} from '../../legacy-config';
 import {GUIStoragePropType} from '../../gui-config';
 import {buildLibraryAssetUrl} from '../../lib/legacy-library-asset-url';
+import bundledAssetUrls from '../../lib/libraries/bundled-asset-urls';
 import Spinner from '../spinner/spinner.jsx';
 import {CATEGORIES} from '../../../src/lib/libraries/decks/index.jsx';
 
@@ -89,12 +90,17 @@ const getAssetTypeForFileExtension = function (fileExtension) {
  * Build the URL a library thumbnail is fetched from. Storage implementations decide how
  * assets are addressed, so the host and the path both come from there. Implementations that
  * predate `getLibraryAssetUrl` get the public Scratch asset service.
+ * Assets bundled with the editor are served from the bundle instead.
  * @param {GUIStorage} [storage] - the active storage implementation.
  * @param {string} assetId - the md5 of the asset.
  * @param {string} dataFormat - the asset's file extension.
  * @returns {string} - the URL to fetch the thumbnail from.
  */
 const getLibraryAssetUrl = function (storage, assetId, dataFormat) {
+    if (bundledAssetUrls[assetId]) {
+        return bundledAssetUrls[assetId];
+    }
+
     if (!storage || typeof storage.getLibraryAssetUrl !== 'function') {
         return buildLibraryAssetUrl(assetId, dataFormat);
     }

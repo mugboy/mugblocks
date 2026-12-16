@@ -11292,6 +11292,44 @@
         "blocks": {}
     },
     {
+        "name": "Hack Club Flag",
+        "tags": [
+            "thing",
+            "flag",
+            "hack club"
+        ],
+        "isStage": false,
+        "costumes": [
+            {
+                "name": "Hack Club Flag",
+                "assetId": "9414447ca2ee91bc617555a00ffbf54f",
+                "md5ext": "9414447ca2ee91bc617555a00ffbf54f.svg",
+                "dataFormat": "svg",
+                "bitmapResolution": 1,
+                "rotationCenterX": 92,
+                "rotationCenterY": 32,
+                "tags": [
+                    "thing",
+                    "flag",
+                    "hack club"
+                ]
+            }
+        ],
+        "sounds": [
+            {
+                "name": "Pop",
+                "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+                "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav",
+                "dataFormat": "wav",
+                "tags": [],
+                "rate": 44100,
+                "sampleCount": 1032
+            }
+        ],
+        "variables": {},
+        "blocks": {}
+    },
+    {
         "name": "Hannah",
         "tags": [
             "people",

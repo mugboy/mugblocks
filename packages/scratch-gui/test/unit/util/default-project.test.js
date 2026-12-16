@@ -1,3 +1,10 @@
+import crypto from 'crypto';
+import fs from 'fs';
+import path from 'path';
+
+import bundledAssetUrls from '../../../src/lib/libraries/bundled-asset-urls';
+import costumeLibrary from '../../../src/lib/libraries/costumes.json';
+import spriteLibrary from '../../../src/lib/libraries/sprites.json';
 import defaultProjectGenerator from '../../../src/lib/default-project/index';
 
 describe('defaultProject', () => {
@@ -16,6 +23,19 @@ describe('defaultProject', () => {
             target.sounds.forEach(sound => {
                 expect(includedAssetIds.includes(sound.assetId)).toBe(true);
             });
+        });
+    });
+
+    test('bundled library assets are in the libraries and cached with the default project', () => {
+        const includedAssetIds = defaultProjectGenerator(() => '').map(obj => obj.id);
+        Object.keys(bundledAssetUrls).forEach(assetId => {
+            expect(includedAssetIds).toContain(assetId);
+            expect(costumeLibrary.some(costume => costume.assetId === assetId)).toBe(true);
+            expect(spriteLibrary.some(sprite => sprite.costumes.some(c => c.assetId === assetId))).toBe(true);
+
+            const file = path.resolve(__dirname, `../../../src/lib/default-project/${assetId}.svg`);
+            expect(crypto.createHash('md5').update(fs.readFileSync(file))
+                .digest('hex')).toBe(assetId);
         });
     });
 });
