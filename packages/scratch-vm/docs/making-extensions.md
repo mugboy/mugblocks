@@ -18,7 +18,7 @@ This tutorial shows how to run your own copy of the Scratch editor locally, and 
 
 A **fork** is your own copy of the project on GitHub. You can change it however you like without affecting the real Scratch.
 
-1. Go to [github.com/scratchfoundation/scratch-editor](https://github.com/scratchfoundation/scratch-editor).
+1. Go to [github.com/scratchfoundation/scratch-editor-hack-club](https://github.com/scratchfoundation/scratch-editor-hack-club).
 2. Click **Fork** (top right), then **Create fork**.
 3. In your code editor’s terminal, navigate to the directory where you want your fork to be downloaded. You may need to use these commands:
    1. `pwd`: show the current directory your terminal is in
@@ -27,20 +27,20 @@ A **fork** is your own copy of the project on GitHub. You can change it however 
 4. In that same terminal, download ("clone") your fork and step inside. To do this, replace `YOUR-USERNAME` with your GitHub username and paste this:
 
 ```sh
-git clone https://github.com/YOUR-USERNAME/scratch-editor.git
+git clone https://github.com/YOUR-USERNAME/scratch-editor-hack-club.git
 ```
 
-Run this command in your terminal to enter the scratch-editor folder.
+Run this command in your terminal to enter the scratch-editor-hack-club folder.
 
 ```sh
-cd scratch-editor
+cd scratch-editor-hack-club
 ```
 
 The repo holds several packages. You'll touch two: **scratch-vm** (the engine that runs blocks) and **scratch-gui** (the editor you see).
 
 ## Step 2: Install, build, and run the editor
 
-Run these from the scratch-editor folder. The first two take a while (10–20 minutes total), so start them and go grab a snack.
+Run these from the scratch-editor-hack-club folder. The first two take a while (10–20 minutes total), so start them and go grab a snack.
 
 ```sh
 npm ci          # download everything the project needs
@@ -161,7 +161,7 @@ The `extensionId` must match the `id` in your `getInfo()` exactly, or Scratch wo
 1. Save both files. The `npm start` terminal rebuilds on its own. If you had stopped it, run `npm start` again.
 2. Refresh [http://localhost:8601](http://localhost:8601).
 3. Click the **Add Extension** button (bottom left) and choose **Hello**.
-4. A green **Hello** category appears with your three blocks. Click **say hello to hackers!** and watch the cat talk!
+4. A green **Hello** category appears with your three blocks. Click **say hello to hackers!** and watch the flag talk!
 
 **If something's off:**
 

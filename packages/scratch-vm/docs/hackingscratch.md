@@ -11,7 +11,7 @@ Before you start, make sure you have:
 
 ## 1. Cloning the repo
 A fork is your own copy of the project on GitHub. You can change it however you like without affecting the real Scratch.
-- Go to https://github.com/scratchfoundation/scratch-editor.
+- Go to https://github.com/scratchfoundation/scratch-editor-hack-club.
 - Click __Fork__ (top right), then __Create fork__.
 
 In your code editor’s terminal, navigate to the directory where you want your fork to be downloaded. You may need to use these commands:
@@ -20,11 +20,11 @@ In your code editor’s terminal, navigate to the directory where you want your 
 - cd: move into a directory
 
 In that same terminal, download ("clone") your fork and step inside. To do this, replace YOUR-USERNAME with your GitHub username and paste this:
-git clone https://github.com/YOUR-USERNAME/scratch-editor.git
+git clone https://github.com/YOUR-USERNAME/scratch-editor-hack-club.git
 
 ## 2. Get it running
 
-You need [Node.js](https://nodejs.org/) installed. From the top folder (```/scratch-editor```) of this repo:
+You need [Node.js](https://nodejs.org/) installed. From the top folder (```/scratch-editor-hack-club```) of this repo:
 
 ```
 npm ci       # install everything (takes a few minutes the first time)
@@ -64,7 +64,7 @@ The editor is split into **packages** (folders inside packages/). Each one does 
 
 ### Make your own blocks (scratch-vm + scratch-gui)
 
-The easiest big win is making an **extension**: a new category of blocks, like Pen or Music. You can look at MAKINGANEXTENSION.md for help with that.
+The easiest big win is making an **extension**: a new category of blocks, like Pen or Music. You can look at [making-extensions.md](making-extensions.md) for help with that.
 
 - ```  packages/scratch-vm/src/extensions/ ```: Every real extension lives here (Pen, Music, Makey Makey and more!) Peek at them to see how bigger extensions work.
 
@@ -94,7 +94,7 @@ Want to change how an **existing** block works? Look in ``` packages/scratch-vm/
 
 - Check out ``` nineties-mode/ ```, ``` oldtimey-mode/ ```, and ``` prehistoric-mode/ ``` in ``` components/ ``` for silly hidden modes you can learn from.
 
-- ``` packages/scratch-gui/src/lib/default-project/ ```: This is the default project you always see when the editor opens (the cat!). Swap in a different starting sprite.
+- ``` packages/scratch-gui/src/lib/default-project/ ```: This is the default project you always see when the editor opens (the flag!). Swap in a different starting sprite.
 
 ### Add drawing tools (scratch-paint)
 

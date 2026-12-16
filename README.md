@@ -11,6 +11,7 @@ packages. It's intended specifically for Hack Club hackathon participants to mak
 Check out our step-by-step guides:
 - 🛠️😸 [Hacking the Scratch Editor](packages/scratch-vm/docs/hackingscratch.md) 🛠️😸
 - 🌀🧱 [Making your own Scratch Extension (add weird new blocks!)](packages/scratch-vm/docs/making-extensions.md) 🌀🧱
+- 🚀🌐 [Putting your Scratch Editor on the web (with GitHub Pages)](packages/scratch-gui/docs/deploying-to-github-pages.md) 🚀🌐
 
 ## What's in this repository?
 
