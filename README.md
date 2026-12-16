@@ -13,6 +13,26 @@ Check out our step-by-step guides:
 - 🌀🧱 [Making your own Scratch Extension (add weird new blocks!)](packages/scratch-vm/docs/making-extensions.md) 🌀🧱
 - 🚀🌐 [Putting your Scratch Editor on the web (with GitHub Pages)](packages/scratch-gui/docs/deploying-to-github-pages.md) 🚀🌐
 
+## What's different in this fork?
+
+This repository is a fork of [scratch-editor](https://github.com/scratchfoundation/scratch-editor), with these
+changes:
+
+- **Branding**: the Scratch logo and Scratch Cat are removed. The menu bar shows a "your logo here" placeholder, and
+  the favicon is a placeholder too.
+- **Default sprite**: new projects start with the Hack Club flag instead of the cat. The flag is also in the sprite
+  and costume libraries, and the Cat and Cat Flying sprites are not.
+- **Scratch website features**: the share button, project page link, My Stuff, and account menu are hidden.
+- **Backpack**: hidden unless a backpack host is given in the URL.
+- **Extensions that need a server**: Translate and Text to Speech are hidden, along with the tutorials that use
+  them. Their Scratch server addresses are removed, as is the one for Speech to Text, so the blocks make no requests
+  until you set your own server.
+- **GitHub Pages**: assets load correctly when the editor is served from a subdirectory, and the playground pages
+  share one bundle, which cuts the build from about 355 MB to 130 MB.
+- **Development**: the dev server rebuilds when you change another package in the workspace, and the primary branch
+  is `main` instead of `develop`.
+- **Guides**: the step-by-step guides listed above.
+
 ## What's in this repository?
 
 The `packages` directory in this repository contains:
