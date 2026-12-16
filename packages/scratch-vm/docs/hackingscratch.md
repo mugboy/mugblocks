@@ -111,6 +111,35 @@ Want to change how an **existing** block works? Look in ``` packages/scratch-vm/
 
 - ``` packages/scratch-gui/src/lib/libraries/ ```: sprites.json, costumes.json, sounds.json, and backdrops.json list what's in the "Choose a..." libraries. The ``` \*-tags.js ``` files control the category filters at the top (Animals, Music, etc.).
 
+### Add your own branding (scratch-gui)
+
+This is your editor now, so make it look like yours! Swap out the "your logo here" box and the Hack Club flag for your own art.
+
+**Put your logo at the top left:**
+
+- Save your logo as ``` my-logo.svg ``` in ``` packages/scratch-gui/src/components/menu-bar/ ```. A PNG works too, just change the file name in the next step.
+- Open ``` menu-bar.jsx ``` in that same folder and add this line with the other imports at the top:
+
+```jsx
+import myLogo from './my-logo.svg';
+```
+
+- Search for ``` logo_img ```. Replace that whole ``` <span> ``` (from ``` <span ``` to ``` </span> ```) with:
+
+```jsx
+<img alt="My logo" src={myLogo} style={{height: '2rem'}} />
+```
+
+**Make your own default sprite:**
+
+- Draw your sprite in the **Costumes** tab of your editor, in vector mode. Then right-click the costume in the list and choose **export** to save it as an SVG file.
+- In ``` packages/scratch-gui/src/lib/default-project/ ```, replace ``` 9414447ca2ee91bc617555a00ffbf54f.svg ``` (the Hack Club flag) with your file. Keep that same long file name so the editor can find it.
+- In ``` project-data.ts ``` in that same folder, find ``` rotationCenterX: 92 ``` and ``` rotationCenterY: 32 ```. Change them to half of your costume's width and half of its height, so your sprite spins around its middle. The size is shown under the costume's name in the Costumes tab.
+- Refresh the page to meet your new sprite! It also replaces the flag in the "Choose a Sprite" and "Choose a Costume" libraries.
+- If you run the tests, the one for "bundled library assets" will fail, because it checks that the file is still the original flag. Your editor will work fine.
+
+**Bonus:** replace ``` packages/scratch-gui/static/favicon.ico ``` to change the icon in the browser tab.
+
 ## 5. Tips
 
 - **Use the browser's DevTools** by hitting **F12 / Cmd+Option+I**. When you use ``` console.log() ``` anywhere in the code, the result is printed out in the DevTools panel.
