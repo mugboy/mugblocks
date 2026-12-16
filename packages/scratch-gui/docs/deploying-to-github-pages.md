@@ -78,5 +78,5 @@ The workflow builds and publishes your new version. When it's done, refresh your
 **Good to know:**
 
 * Every branch you push with changes in `packages` gets its own copy of the site, at an address with that branch's name in place of `main`. Any character in the name that isn't a letter, number, `.`, `_`, or `-` becomes `_`, so `my/branch` becomes `my_branch`.
-* Each copy is over 400 MB, and GitHub Pages sites have a 1 GB limit. Stick to one or two published branches. To remove a copy, delete its folder from the `gh-pages` branch.
+* Each copy is over 400 MB, so publishing gets slower as you add branches. If you have lots of them and publishing starts to fail, delete the folders you don't need from the `gh-pages` branch.
 * Your site is public, so don't put passwords or secret API keys in your code.
