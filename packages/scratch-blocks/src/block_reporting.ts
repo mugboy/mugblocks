@@ -18,7 +18,7 @@ export function reportValue(id: string, value: string) {
       break
     }
   }
-  if (!field) field = block.inputList[0]?.connection?.targetBlock()?.inputList[0]?.fieldRow[0] ?? (block as Field<any>)
+  if (!field) field = block.inputList[0]?.connection?.targetBlock()?.inputList[0]?.fieldRow[0] ?? (block as unknown as Blockly.Field<any>)
 
   const contentDiv = Blockly.DropDownDiv.getContentDiv()
   const valueReportBox = document.createElement('div')
