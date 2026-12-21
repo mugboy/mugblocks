@@ -160,7 +160,7 @@
   "OPERATORS_ROUND": "round %1",
   "OPERATORS_TRUE": "true",
   "OPERATORS_FALSE": "false",
-  "OPERATORS_TRUTHY_CAST": " %1 ",
+  "OPERATORS_TRUTHY_CAST": "%1",
   "OPERATORS_MATHOP": "%1 of %2",
   "OPERATORS_MATHOP_ABS": "abs",
   "OPERATORS_MATHOP_FLOOR": "floor",
