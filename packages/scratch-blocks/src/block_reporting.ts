@@ -26,5 +26,5 @@ export function reportValue(id: string, value: string) {
   valueReportBox.innerText = value
   contentDiv.appendChild(valueReportBox)
   Blockly.DropDownDiv.setColour(Colours.valueReportBackground, Colours.valueReportBorder)
-  Blockly.DropDownDiv.showPositionedByBlock(field, block)
+  Blockly.DropDownDiv.showPositionedByBlock(field, block);
 }
