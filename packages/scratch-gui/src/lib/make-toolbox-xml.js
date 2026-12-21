@@ -672,6 +672,16 @@ const operators = function (isInitialSetup, isStage, targetId, colors) {
         <block type="operator_or"/>
         <block type="operator_not"/>
         ${blockSeparator}
+        <block type="operator_true"/>
+        <block type="operator_false"/>
+        <block type="operator_truthy_cast">
+            <value name="VALUE">
+                <shadow type="text">
+                    <field name="TEXT"></field>
+                </shadow>
+            </value>
+        </block>
+        ${blockSeparator}
         ${isInitialSetup ? '' : `
             <block type="operator_join">
                 <value name="STRING1">

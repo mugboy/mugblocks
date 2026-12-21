@@ -385,6 +385,49 @@ Blockly.Blocks.operator_round = {
   },
 }
 
+Blockly.Blocks.operator_true = {
+  /**
+   * Returns true.
+   */
+  init: function (this: Blockly.Block) {
+    this.jsonInit({
+      message0: Blockly.Msg.OPERATORS_TRUE,
+      extensions: ['colours_operators', 'output_boolean'],
+    })
+  },
+}
+
+Blockly.Blocks.operator_false = {
+  /**
+   * Returns true.
+   */
+  init: function (this: Blockly.Block) {
+    this.jsonInit({
+      message0: Blockly.Msg.OPERATORS_FALSE,
+      extensions: ['colours_operators', 'output_boolean'],
+    })
+  },
+}
+
+Blockly.Blocks.operator_truthy_cast = {
+  /**
+   * Returns true.
+   */
+  init: function (this: Blockly.Block) {
+    this.jsonInit({
+      message0: Blockly.Msg.OPERATORS_TRUTHY_CAST,
+      args0: [
+        {
+          type: "input_value",
+          name: "VALUE",
+        }
+      ],
+      extensions: ['colours_operators', 'output_boolean'],
+    })
+  },
+}
+
+
 Blockly.Blocks.operator_mathop = {
   /**
    * Block for "advanced" math ops on a number.

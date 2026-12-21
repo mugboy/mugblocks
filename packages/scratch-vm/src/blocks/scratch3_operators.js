@@ -33,7 +33,10 @@ class Scratch3OperatorsBlocks {
             operator_contains: this.contains,
             operator_mod: this.mod,
             operator_round: this.round,
-            operator_mathop: this.mathop
+            operator_mathop: this.mathop,
+            operator_true: this.true,
+            operator_false: this.false,
+            operator_truthy_cast: this.truthyCast
         };
     }
 
@@ -148,6 +151,18 @@ class Scratch3OperatorsBlocks {
         case '10 ^': return Math.pow(10, n);
         }
         return 0;
+    }
+
+    true () {
+        return true;
+    }
+
+    false () {
+        return false;
+    }
+
+    truthyCast (args) {
+        return Cast.toBoolean(args.VALUE);
     }
 }
 

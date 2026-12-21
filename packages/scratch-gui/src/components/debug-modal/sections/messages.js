@@ -295,5 +295,17 @@ export const messages = defineMessages({
             // eslint-disable-next-line @stylistic/max-len
             'Ask one to three people to try your code, as different people may have different perspectives or solutions!',
         description: 'description for the "ask for help" section of the debug modal'
-    }
+    },
+    whatAreYouDoingTitle: {
+        id: 'gui.debugModal.whatAreYouDoing.title',
+        defaultMessage: 'What are you DOING 😭✌️',
+        description: 'title for the "SON" section'
+    },
+    whatAreYouDoingDescription: {
+        id: 'gui.debugModal.whatAreYouDoing.description1',
+        defaultMessage:
+            // eslint-disable-next-line @stylistic/max-len
+            'yeah you\'re cooked 🥀🥀',
+        description: 'description for the "ask for help" section of the debug modal'
+    },
 });

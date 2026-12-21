@@ -4,6 +4,7 @@ import {messages} from './messages.js';
 
 import addSoundCheckpoints from '../icons/icon--add-sound-checkpoints.svg';
 import askForHelp from '../icons/icon--ask-for-help.svg';
+import son from '../icons/icon--SONTURO-GOJO.png'
 import breakItDown from '../icons/icon--break-it-down.svg';
 import checkCodeSequence from '../icons/icon--check-code-sequence.svg';
 import checkTheValues from '../icons/icon--check-the-values.svg';
@@ -140,5 +141,12 @@ export const sections = [
             <p><FormattedMessage {...messages.askForHelpDescription2} /></p>
         </div>,
         image: askForHelp
+    }, {
+        id: 'whatAreYouDoing',
+        title: messages.whatAreYouDoingTitle,
+        description: <div>
+            <p><FormattedMessage {...messages.whatAreYouDoingDescription} /></p>
+        </div>,
+        image: son
     }
 ];
