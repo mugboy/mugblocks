@@ -466,6 +466,12 @@ const control = function (isInitialSetup, isStage, targetId, colors) {
             </block>
             <block type="control_delete_this_clone"/>
         `}
+        ${blockSeparator}
+        <block type="control_all_at_once"/>
+        ${blockSeparator}
+        <block id="control_get_counter" type="control_get_counter"/>
+        <block type="control_incr_counter"/>
+        <block type="control_clear_counter"/>
         ${categorySeparator}
     </category>
     `;

@@ -398,7 +398,8 @@ Blockly.Blocks.control_get_counter = {
   init: function (this: Blockly.Block) {
     this.jsonInit({
       message0: Blockly.Msg.CONTROL_COUNTER,
-      extensions: ['colours_control', 'output_number'],
+      extensions: ['colours_control', 'output_number', 'monitor_block'],
+      checkboxInFlyout: true
     })
   },
 }

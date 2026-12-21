@@ -26,6 +26,7 @@ const categoryColorMap = {
     looks: 'looks',
     motion: 'motion',
     list: 'data_lists',
+    control: 'control',
     extension: 'pen'
 };
 

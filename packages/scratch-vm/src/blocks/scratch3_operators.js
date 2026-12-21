@@ -153,6 +153,15 @@ class Scratch3OperatorsBlocks {
         return 0;
     }
 
+    getMonitored () {
+        return {
+            control_get_counter: {
+                getId: () => 'control_get_counter'
+            }
+        };
+    }
+
+
     true () {
         return true;
     }
