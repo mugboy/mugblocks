@@ -1,0 +1,128 @@
+TAP version 14
+# Subtest: spec
+    ok 1 - type is object
+    ok 2 - type is function
+    1..2
+ok 1 - spec # time=6.078ms
+
+# Subtest: pass block spec
+    ok 1 - should be equivalent
+    1..1
+ok 2 - pass block spec # time=7.115ms
+
+[37m2026-12-21 18:03:47.668[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  3.png
+[37m2026-12-21 18:03:47.674[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:22[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  1.wav
+[37m2026-12-21 18:03:47.674[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  1.svg
+[37m2026-12-21 18:03:47.676[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  2.svg
+[37m2026-12-21 18:03:47.677[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:22[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  0.wav
+[37m2026-12-21 18:03:47.680[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  739b5e2a2435f6e1ec2993791b423146.png
+[37m2026-12-21 18:03:47.681[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-sound.js:86[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  83a9787d4cb6f3b7632b4ddfebf74367.wav
+[37m2026-12-21 18:03:47.681[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  f9a1c175dbe2e5dee472858dd30d16bb.svg
+[37m2026-12-21 18:03:47.682[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  6e8bd9ae68fdb02b7e1e3df656a75635.svg
+[37m2026-12-21 18:03:47.682[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-sound.js:86[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  83c36d806dc92327b9e7049a565c6bff.wav
+# Subtest: default
+    ok 1 - type is object
+    ok 2 - type is object
+    ok 3 - type is object
+    ok 4 - should be equal
+    ok 5 - type is string
+    ok 6 - type is object
+    ok 7 - type is object
+    ok 8 - type is object
+    ok 9 - should be equal
+    ok 10 - should be equal
+    ok 11 - should be equal
+    ok 12 - should be equal
+    ok 13 - should be equal
+    ok 14 - type is string
+    ok 15 - type is object
+    ok 16 - type is object
+    ok 17 - type is object
+    ok 18 - should be equal
+    ok 19 - should be equal
+    ok 20 - should be equal
+    ok 21 - should be equal
+    1..21
+ok 3 - default # time=31.346ms
+
+[37m2026-12-21 18:03:47.698[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  3.png
+[37m2026-12-21 18:03:47.699[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:22[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  1.wav
+[37m2026-12-21 18:03:47.700[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  1.svg
+[37m2026-12-21 18:03:47.701[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  2.svg
+[37m2026-12-21 18:03:47.703[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:22[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  0.wav
+[37m2026-12-21 18:03:47.705[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  739b5e2a2435f6e1ec2993791b423146.png
+[37m2026-12-21 18:03:47.706[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-sound.js:86[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  83a9787d4cb6f3b7632b4ddfebf74367.wav
+[37m2026-12-21 18:03:47.707[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  f9a1c175dbe2e5dee472858dd30d16bb.svg
+[37m2026-12-21 18:03:47.708[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  6e8bd9ae68fdb02b7e1e3df656a75635.svg
+[37m2026-12-21 18:03:47.708[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-sound.js:86[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  83c36d806dc92327b9e7049a565c6bff.wav
+# Subtest: data scoping
+    ok 1 - should be equal
+    ok 2 - should be equal
+    1..2
+ok 4 - data scoping # time=32.734ms
+
+[37m2026-12-21 18:03:47.733[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  3.png
+[37m2026-12-21 18:03:47.735[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:22[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  1.wav
+[37m2026-12-21 18:03:47.736[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  1.svg
+[37m2026-12-21 18:03:47.737[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  2.svg
+[37m2026-12-21 18:03:47.738[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:22[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  0.wav
+[37m2026-12-21 18:03:47.739[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  739b5e2a2435f6e1ec2993791b423146.png
+[37m2026-12-21 18:03:47.739[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-sound.js:86[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  83a9787d4cb6f3b7632b4ddfebf74367.wav
+[37m2026-12-21 18:03:47.740[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  09dc888b0b7df19f70d81588ae73420e.svg
+[37m2026-12-21 18:03:47.740[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  3696356a03a8d938318876a593572843.svg
+[37m2026-12-21 18:03:47.741[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-sound.js:86[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  83c36d806dc92327b9e7049a565c6bff.wav
+# Subtest: whenclicked blocks imported separately
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    ok 4 - should be equal
+    1..4
+ok 5 - whenclicked blocks imported separately # time=21.301ms
+
+[37m2026-12-21 18:03:47.758[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  15.png
+[37m2026-12-21 18:03:47.759[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:22[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  1.wav
+[37m2026-12-21 18:03:47.762[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  1.svg
+[37m2026-12-21 18:03:47.762[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  2.svg
+[37m2026-12-21 18:03:47.763[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:22[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  0.wav
+[37m2026-12-21 18:03:47.764[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  3.svg
+[37m2026-12-21 18:03:47.765[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  4.svg
+[37m2026-12-21 18:03:47.766[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:22[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  1.wav
+[37m2026-12-21 18:03:47.767[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  5.svg
+[37m2026-12-21 18:03:47.768[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  6.svg
+[37m2026-12-21 18:03:47.768[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  7.svg
+[37m2026-12-21 18:03:47.769[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  8.svg
+[37m2026-12-21 18:03:47.770[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  9.svg
+[37m2026-12-21 18:03:47.770[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  10.svg
+[37m2026-12-21 18:03:47.771[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  11.svg
+[37m2026-12-21 18:03:47.772[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  12.svg
+[37m2026-12-21 18:03:47.773[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  13.svg
+[37m2026-12-21 18:03:47.773[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:85[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  14.svg
+[37m2026-12-21 18:03:47.774[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/serialization/deserialize-assets.js:22[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  1.wav
+[37m2026-12-21 18:03:47.775[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  739b5e2a2435f6e1ec2993791b423146.png
+[37m2026-12-21 18:03:47.776[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-sound.js:86[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  83a9787d4cb6f3b7632b4ddfebf74367.wav
+[37m2026-12-21 18:03:47.776[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  09dc888b0b7df19f70d81588ae73420e.svg
+[37m2026-12-21 18:03:47.776[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  3696356a03a8d938318876a593572843.svg
+[37m2026-12-21 18:03:47.777[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-sound.js:86[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  83c36d806dc92327b9e7049a565c6bff.wav
+[37m2026-12-21 18:03:47.777[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  534d9924d2f9bfe240f041e3ce55ccf5.svg
+[37m2026-12-21 18:03:47.778[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  8be1e90e19cd1faced8a2e83c2b5c90d.svg
+[37m2026-12-21 18:03:47.778[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-sound.js:86[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  83a9787d4cb6f3b7632b4ddfebf74367.wav
+[37m2026-12-21 18:03:47.779[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  d713270e235851e5962becd73a951771.svg
+[37m2026-12-21 18:03:47.779[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  8c2d59c50a97d33b096f629258f02be6.svg
+[37m2026-12-21 18:03:47.780[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  7f3f51f495c39809bed95991dfa1f80d.svg
+[37m2026-12-21 18:03:47.780[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  61ba83d6bded299dd91168eb24cd379f.svg
+[37m2026-12-21 18:03:47.780[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  1beeb8f034a1128c9a799297b0b7fc26.svg
+[37m2026-12-21 18:03:47.780[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  451e0a565e95d945fe2addfe609ee9df.svg
+[37m2026-12-21 18:03:47.781[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  58b3c9b7a41dde698fa2b427b502c1fa.svg
+[37m2026-12-21 18:03:47.781[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  e952c8b14eeac894302d07d37a45ed99.svg
+[37m2026-12-21 18:03:47.781[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  b00b1123e3bfcb600242528d059ffcfb.svg
+[37m2026-12-21 18:03:47.782[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-costume.js:373[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load costume asset:  e08fd1a7397efcfe0e3691f945693cb4.svg
+[37m2026-12-21 18:03:47.782[39m[0m[0m	[33m[1mWARN[22m[39m[0m[0m	[37mpackages/scratch-vm/src/import/load-sound.js:86[39m[0m[0m[1m[37m	scratch-vm[39m[22m[0m[0m	No storage module present; cannot load sound asset:  83a9787d4cb6f3b7632b4ddfebf74367.wav
+# Subtest: Ordering
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    1..3
+ok 6 - Ordering # time=42.052ms
+
+1..6
+# time=3127.036ms

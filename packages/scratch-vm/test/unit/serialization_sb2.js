@@ -5,10 +5,19 @@ const extractProjectJson = require('../fixtures/readProjectFile').extractProject
 const RenderedTarget = require('../../src/sprites/rendered-target');
 const Runtime = require('../../src/engine/runtime');
 const sb2 = require('../../src/serialization/sb2');
+const specMap = require('../../src/serialization/sb2_specmap');
 
 test('spec', t => {
     t.type(sb2, 'object');
     t.type(sb2.deserialize, 'function');
+    t.end();
+});
+
+test('pass block spec', t => {
+    t.same(specMap.pass, {
+        opcode: 'control_pass',
+        argMap: []
+    });
     t.end();
 });
 

@@ -22,6 +22,7 @@ class Scratch3OperatorsBlocks {
             operator_divide: this.divide,
             operator_lt: this.lt,
             operator_equals: this.equals,
+            operator_not_equals: this.notEquals,
             operator_gt: this.gt,
             operator_and: this.and,
             operator_or: this.or,
@@ -62,6 +63,10 @@ class Scratch3OperatorsBlocks {
 
     equals (args) {
         return Cast.compare(args.OPERAND1, args.OPERAND2) === 0;
+    }
+
+    notEquals (args) {
+        return Cast.compare(args.OPERAND1, args.OPERAND2) !== 0;
     }
 
     gt (args) {
@@ -152,16 +157,6 @@ class Scratch3OperatorsBlocks {
         }
         return 0;
     }
-
-    getMonitored () {
-        return {
-            control_get_counter: {
-                getId: () => 'control_get_counter'
-            }
-        };
-    }
-
-
     true () {
         return true;
     }

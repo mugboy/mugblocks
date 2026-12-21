@@ -468,6 +468,7 @@ const control = function (isInitialSetup, isStage, targetId, colors) {
         `}
         ${blockSeparator}
         <block type="control_all_at_once"/>
+        <block type="control_pass"/>
         ${blockSeparator}
         <block id="control_get_counter" type="control_get_counter"/>
         <block type="control_incr_counter"/>
@@ -662,6 +663,18 @@ const operators = function (isInitialSetup, isStage, targetId, colors) {
             </value>
         </block>
         <block type="operator_equals">
+            <value name="OPERAND1">
+                <shadow type="text">
+                    <field name="TEXT"/>
+                </shadow>
+            </value>
+            <value name="OPERAND2">
+                <shadow type="text">
+                    <field name="TEXT">50</field>
+                </shadow>
+            </value>
+        </block>
+        <block type="operator_not_equals">
             <value name="OPERAND1">
                 <shadow type="text">
                     <field name="TEXT"/>

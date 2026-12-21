@@ -981,6 +981,11 @@ const specMap = {
         argMap: [
         ]
     },
+    'pass': {
+        opcode: 'control_pass',
+        argMap: [
+        ]
+    },
     'warpSpeed': {
         opcode: 'control_all_at_once',
         argMap: [

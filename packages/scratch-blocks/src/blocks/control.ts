@@ -457,3 +457,16 @@ Blockly.Blocks.control_all_at_once = {
     })
   },
 }
+
+Blockly.Blocks.control_pass = {
+  /**
+   * Block to add one to the counter value. This is an obsolete block that is
+   * implemented for compatibility with Scratch 2.0 projects.
+   */
+  init: function (this: Blockly.Block) {
+    this.jsonInit({
+      message0: Blockly.Msg.CONTROL_PASS,
+      extensions: ['colours_control', 'shape_statement'],
+    })
+  },
+}

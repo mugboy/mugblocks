@@ -37,6 +37,10 @@ const config = {
   },
   devtool: /** @type {Configuration["devtool"]} */ (false),
   ignoreWarnings: /** @type {Configuration["ignoreWarnings"]} */ ([]),
+  watchOptions: {
+    poll: 1000,
+    aggregateTimeout: 200,
+  }
 }
 
 /**

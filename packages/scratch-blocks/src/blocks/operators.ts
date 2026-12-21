@@ -172,6 +172,72 @@ Blockly.Blocks.operator_equals = {
   },
 }
 
+Blockly.Blocks.operator_equals = {
+  /**
+   * Block for equals comparator.
+   */
+  init: function (this: Blockly.Block) {
+    this.jsonInit({
+      message0: Blockly.Msg.OPERATORS_EQUALS,
+      args0: [
+        {
+          type: 'input_value',
+          name: 'OPERAND1',
+        },
+        {
+          type: 'input_value',
+          name: 'OPERAND2',
+        },
+      ],
+      extensions: ['colours_operators', 'output_boolean'],
+    })
+  },
+}
+
+Blockly.Blocks.operator_equals = {
+  /**
+   * Block for equals comparator.
+   */
+  init: function (this: Blockly.Block) {
+    this.jsonInit({
+      message0: Blockly.Msg.OPERATORS_EQUALS,
+      args0: [
+        {
+          type: 'input_value',
+          name: 'OPERAND1',
+        },
+        {
+          type: 'input_value',
+          name: 'OPERAND2',
+        },
+      ],
+      extensions: ['colours_operators', 'output_boolean'],
+    })
+  },
+}
+
+Blockly.Blocks.operator_not_equals = {
+  /**
+   * Block for equals comparator.
+   */
+  init: function (this: Blockly.Block) {
+    this.jsonInit({
+      message0: Blockly.Msg.OPERATORS_NOT_EQUALS,
+      args0: [
+        {
+          type: 'input_value',
+          name: 'OPERAND1',
+        },
+        {
+          type: 'input_value',
+          name: 'OPERAND2',
+        },
+      ],
+      extensions: ['colours_operators', 'output_boolean'],
+    })
+  },
+}
+
 Blockly.Blocks.operator_gt = {
   /**
    * Block for greater than comparator.
