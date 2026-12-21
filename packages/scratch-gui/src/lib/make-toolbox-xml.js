@@ -434,12 +434,20 @@ const control = function (isInitialSetup, isStage, targetId, colors) {
                 </shadow>
             </value>
         </block>
+        <block type="control_for_each">
+            <value name="VALUE">
+                <shadow type="math_positive_number">
+                    <field name="NUM">10</field>
+                </shadow>
+            </value>
+        </block>
         <block id="forever" type="control_forever"/>
         ${blockSeparator}
         <block type="control_if"/>
         <block type="control_if_else"/>
         <block id="wait_until" type="control_wait_until"/>
         <block id="repeat_until" type="control_repeat_until"/>
+        <block id="control_while" type="control_while"/>
         ${blockSeparator}
         <block type="control_stop"/>
         ${blockSeparator}
