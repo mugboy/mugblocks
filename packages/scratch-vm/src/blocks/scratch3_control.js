@@ -203,9 +203,11 @@ class Scratch3ControlBlocks {
         util.startBranch(1, false);
     }
 
-    pass (args, util) {
+    pass () {
         // Does nothing. Same as the `pass` keyword in python, except its optional and is only for aesthetic purposes.
     }
+
+    
 }
 
 module.exports = Scratch3ControlBlocks;

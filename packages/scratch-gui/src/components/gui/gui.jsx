@@ -233,6 +233,10 @@ const GUIComponent = props => {
         }
     }, [theme, hasActiveMembership, props.setTheme]);
 
+    useEffect(() => {
+        document.documentElement.dataset.colorMode = colorMode;
+    }, [colorMode]);
+
     const tabClassNames = {
         tabs: styles.tabs,
         tab: classNames(tabStyles.reactTabsTab, styles.tab),
@@ -276,6 +280,7 @@ const GUIComponent = props => {
             <ModalFocusProvider>
                 <Box
                     className={styles.pageWrapper}
+                    data-color-mode={colorMode}
                     dir={isRtl ? 'rtl' : 'ltr'}
                     {...componentProps}
                 >

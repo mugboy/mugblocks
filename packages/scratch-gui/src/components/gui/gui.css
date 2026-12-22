@@ -279,3 +279,11 @@ body .alerts-container {
 :global(.ReactModal__Body--open) {
     overflow: hidden;
 }
+
+:global(html[data-color-mode="dark"]) {
+    --ui-primary: #18181B;
+    --ui-secondary: #202024;
+    --ui-tertiary: #303036;
+    --ui-surface: #27272A;
+    --text-primary: #E4E4E7;
+}

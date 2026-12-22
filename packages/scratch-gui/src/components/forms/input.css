@@ -29,6 +29,7 @@
     text-overflow: ellipsis;
     white-space: nowrap;
     min-width: 0;
+    background-color: $ui-surface;
 }
 
 .input-form:hover {
