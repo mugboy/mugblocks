@@ -1,0 +1,18 @@
+# Mac OS
+.DS_Store
+
+# NPM
+/node_modules
+npm-*
+
+# generated locale files
+/locales
+
+# generated build files
+/dist
+
+# TypeScript incremental build cache
+/scripts/tsconfig.tsbuildinfo
+
+# help-sync change-detection baseline (restored from and saved to CI cache, not committed)
+/scripts/help-sync-baseline.json
