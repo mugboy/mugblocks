@@ -50,7 +50,7 @@ const playgroundConfig = baseConfig
             patterns: [
                 {
                     context: 'src/playground',
-                    from: '*.+(html|css)'
+                    from: '*.+(html|css|svg)'
                 }
             ]
         })
