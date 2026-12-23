@@ -186,6 +186,7 @@ class SeleniumHelper {
         const args = [];
         if (USE_HEADLESS) {
             args.push('--headless');
+            args.push('--enable-unsafe-swiftshader');
         }
 
         // Stub getUserMedia to always not allow access
