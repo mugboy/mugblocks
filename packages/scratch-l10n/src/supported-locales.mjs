@@ -23,6 +23,7 @@ const locales = {
   et: { name: 'Eesti' },
   el: { name: 'Ελληνικά' },
   en: { name: 'English' },
+  'en-248': { name: "Gamer English" },
   es: { name: 'Español (España)' },
   'es-419': { name: 'Español Latinoamericano' },
   eo: { name: 'Esperanto' },

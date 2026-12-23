@@ -35,7 +35,12 @@
     "test": "npm test --workspaces",
     "update-legal": "scripts/update-legal.sh",
     "version": "cross-env-shell ./scripts/npm-version.sh",
-    "watch": "npm run watch --workspace=@scratch/scratch-blocks & npm run watch --workspace=@scratch/scratch-vm"
+    
+  "watch:v": "npm run watch -w @scratch/scratch-vm",
+  "watch:b": "npm run watch -w @scratch/scratch-blocks",
+  "watch:l": "chokidar 'packages/scratch-l10n/editor/**/*.json' -c 'npm run build:data -w @scratch/scratch-l10n'",
+  "watch:r": "npm run watch -w @scratch/scratch-render",
+  "watch:s": "npm run watch -w @scratch/scratch-storage"
   },
   "config": {
     "commitizen": {
