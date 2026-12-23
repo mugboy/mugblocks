@@ -469,7 +469,7 @@ const GUIComponent = props => {
                                                 src={soundsIcon}
                                             />
                                             <FormattedMessage
-                                                defaultMessage="Sounds"
+                                                defaultMessage="Sounds!"
                                                 description="Button to get to the sounds panel"
                                                 id="gui.gui.soundsTab"
                                             />
