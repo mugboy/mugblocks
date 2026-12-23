@@ -35,7 +35,7 @@ image.addEventListener('load', () => {
 image.crossOrigin = 'anonymous';
 image.src = 'https://cdn.assets.scratch.mit.edu/internalapi/asset/7e24c99c1b853e52f8e7f9004416fa34.png/get/';
 
-// SVG (cat 1-a)
+// SVG (Hack Club flag)
 const xhr = new XMLHttpRequest();
 xhr.addEventListener('load', async () => {
     const skinId = await renderer.createSVGSkin(xhr.responseText);
@@ -45,7 +45,7 @@ xhr.addEventListener('load', async () => {
         });
     }
 });
-xhr.open('GET', 'https://cdn.assets.scratch.mit.edu/internalapi/asset/b7853f557e4426412e64bb3da6531a99.svg/get/');
+xhr.open('GET', './hack-club-flag.svg');
 xhr.send();
 
 if (wantedSkin === WantedSkinType.pen) {
