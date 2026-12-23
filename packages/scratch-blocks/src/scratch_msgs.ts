@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 import * as Blockly from 'blockly/core'
-import blocksMsgs from 'scratch-l10n/locales/blocks-msgs.js'
+import blocksMsgs from '@scratch/scratch-l10n/locales/blocks-msgs.js'
 import en from '../msg/json/en.json'
 
 type Messages = Record<string, string>

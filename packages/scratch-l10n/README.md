@@ -16,8 +16,8 @@ Most other directories contain the localization data itself: both source and tra
 ### Basic Use
 
 ```js
-import locales, { localeData, isRtl } from 'scratch-l10n'
-import editorMessages from 'scratch-l10n/locales/editor-messages'
+import locales, { localeData, isRtl } from '@scratch/scratch-l10n'
+import editorMessages from '@scratch/scratch-l10n/locales/editor-messages'
 ```
 
 - `locales`: currently supported locales for the Scratch project

@@ -1,7 +1,17 @@
 {
-  "name": "scratch-l10n",
-  "version": "6.2.29",
+  "name": "@scratch/scratch-l10n",
+  "version": "16.1.0",
   "description": "Localization for the Scratch 3.0 components",
+  "homepage": "https://github.com/scratchfoundation/scratch-l10n#readme",
+  "bugs": {
+    "url": "https://github.com/scratchfoundation/scratch-l10n/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/scratchfoundation/scratch-editor.git"
+  },
+  "license": "AGPL-3.0-only",
+  "author": "Massachusetts Institute of Technology",
   "main": "./dist/l10n.js",
   "browser": "./src/index.mjs",
   "bin": {
@@ -17,7 +27,7 @@
     "lint:js": "eslint && prettier --check .",
     "lint:json": "jshint -e .json www editor/blocks editor/extensions editor/interface editor/paint-editor",
     "lint:types": "tsc -p scripts",
-    "prepare": "husky",
+    "prepublishOnly": "echo \"Please publish through CI only.\" && exit 1",
     "pull:blocks": "./scripts/tx-pull-editor.mts scratch-editor blocks:./editor/blocks/",
     "pull:editor": "./scripts/tx-pull-editor.mts scratch-editor blocks:./editor/blocks/ extensions:./editor/extensions/ interface:./editor/interface/ paint-editor:./editor/paint-editor/",
     "pull:extensions": "./scripts/tx-pull-editor.mts scratch-editor extensions:./editor/extensions/",
@@ -38,16 +48,6 @@
     "validate:paint": "./scripts/validate-translations.mts ./editor/paint-editor/",
     "validate:www": "./scripts/validate-www.mts ./www"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/scratchfoundation/scratch-l10n.git"
-  },
-  "author": "Massachusetts Institute of Technology",
-  "license": "AGPL-3.0-only",
-  "bugs": {
-    "url": "https://github.com/scratchfoundation/scratch-l10n/issues"
-  },
-  "homepage": "https://github.com/scratchfoundation/scratch-l10n#readme",
   "dependencies": {
     "@transifex/api": "8.1.0",
     "async": "3.2.6",
@@ -64,8 +64,6 @@
     "@babel/plugin-transform-async-to-generator": "7.29.17",
     "@babel/preset-env": "7.29.20",
     "@babel/preset-react": "7.29.17",
-    "@commitlint/cli": "21.3.0",
-    "@commitlint/config-conventional": "21.3.0",
     "@types/async": "3.2.26",
     "@types/lodash.defaultsdeep": "4.6.9",
     "@types/node": "26.6.12",
@@ -73,19 +71,11 @@
     "eslint": "10.17.0",
     "eslint-config-scratch": "16.0.8",
     "globals": "17.15.0",
-    "husky": "9.1.7",
     "jshint": "2.13.6",
     "prettier": "3.10.3",
     "rimraf": "6.1.5",
-    "scratch-semantic-release-config": "4.0.2",
-    "semantic-release": "25.0.9",
     "typescript": "6.0.3",
     "webpack": "4.47.0",
     "webpack-cli": "3.3.12"
-  },
-  "config": {
-    "commitizen": {
-      "path": "cz-conventional-changelog"
-    }
   }
 }

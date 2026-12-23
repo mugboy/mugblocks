@@ -1,6 +1,6 @@
 import {updateIntl as superUpdateIntl, IntlProvider, intlReducer} from 'react-intl-redux';
 
-import paintMessages from 'scratch-l10n/locales/paint-editor-msgs';
+import paintMessages from '@scratch/scratch-l10n/locales/paint-editor-msgs';
 
 const intlInitialState = {
     intl: {

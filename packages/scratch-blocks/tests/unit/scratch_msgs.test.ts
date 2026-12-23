@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 import * as Blockly from 'blockly/core'
-import supportedLocales from 'scratch-l10n'
+import supportedLocales from '@scratch/scratch-l10n'
 import { afterEach, describe, expect, it } from 'vitest'
 import en from '../../msg/json/en.json'
 import { ScratchMsgs } from '../../src/scratch_msgs'
