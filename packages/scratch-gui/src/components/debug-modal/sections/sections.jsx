@@ -4,7 +4,7 @@ import {messages} from './messages.js';
 
 import addSoundCheckpoints from '../icons/icon--add-sound-checkpoints.svg';
 import askForHelp from '../icons/icon--ask-for-help.svg';
-import son from '../icons/icon--SONTURO-GOJO.png'
+import son from '../icons/icon--SONTURO-GOJO.png';
 import breakItDown from '../icons/icon--break-it-down.svg';
 import checkCodeSequence from '../icons/icon--check-code-sequence.svg';
 import checkTheValues from '../icons/icon--check-the-values.svg';

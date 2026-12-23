@@ -307,5 +307,5 @@ export const messages = defineMessages({
             // eslint-disable-next-line @stylistic/max-len
             'yeah you\'re cooked 🥀🥀',
         description: 'description for the "ask for help" section of the debug modal'
-    },
+    }
 });
